@@ -1,24 +1,57 @@
-In the following, we describe the osc release process (thanks to Adrian, who
-told me how he rolled out osc releases in the past).
+# New release on GitHub
 
-Prepare the osc git tree:
-* update NEWS file
-* set \_\_version\_\_ in core.py and commit
-* append "git" to the previously set version string and commit
-* create an annotated tag for the commit, which was created in the second step (git tag -a ...)
-* push the changes (including the tag)
+## Clone the sources
+```
+git clone git@github.com:openSUSE/osc.git
+cd osc
+```
 
-Update the openSUSE:Tools/osc package:
-* update the _service file (tar_scm's "version" and "revision" parameters)
-* run "osc service disabledrun"
-* create a changes entry etc. and commit
+## Increase version
+Increase `__version__` in `osc/__init__.py`.
+The version format is `MAJOR.MINOR.PATCH`. Increase `PATCH` if you're making a patch release. If any features are included, increase `MINOR`.
 
-Update the devel:tools:scm/osc package:
-* update the _service file (tar_scm's "versionprefix")
+## Update NEWS
+Generate a list of changes from the previous release:
+```
+git log --oneline --no-decorate --no-merges  $(git describe --tags --abbrev=0)..HEAD
+```
+Update `NEWS` file accordingly. Include only changes relevant to the users. For example if there's a commit that did not get to any release and was immediately reverted, there's no need to mention it.
+
+## Commit, tag, push
+```
+git commit -m "release MAJOR.MINOR.PATCH" -a
+git tag MAJOR.MINOR.PATCH
+git push
+git push --tags
+```
+
+# Releasing to openSUSE:Tools
+
+## Branch the package
+Go to https://build.opensuse.org/package/show/openSUSE:Tools/osc and click `Branch Package`
+
+## Checkout the package
+```
+osc co <your-branch>/osc
+cd $_
+```
+
+## Update sources
+* Remove the current tarball: `osc rm *.tar.gz && rm *.tar.gz`
+* Change `Version` in `osc.spec`
+* Generate a new tarball and apply the version change to other files: `osc service manualrun`
+* Add the new tarball: `osc add *.tar.gz`
+* Update the changelog by running `osc vc` and use the relevant part of the NEWS file from git
+* Review output of `osc status` and `osc diff` commands
+* Push changes: `osc commit`
+
+## Submit a request to openSUSE:Tools
+Run `osc sr` or `osc sr --supersede=<OLD-REQUEST-ID>` if superseding an existing request.
 
 If within the next few days no major bugs are reported, the openSUSE:Tools/osc
 package is submitted to openSUSE:Factory. Moreover, if no major bugs are reported in
 the next two weeks, a maintenance update is created for all released openSUSE versions.
+
 
 # Releasing to pypi
 ```
