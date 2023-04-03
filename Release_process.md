@@ -7,8 +7,10 @@ cd osc
 ```
 
 ## Increase version
-Increase `__version__` in `osc/__init__.py`.
-The version format is `MAJOR.MINOR.PATCH`. Increase `PATCH` if you're making a patch release. If any features are included, increase `MINOR`.
+- Increase `__version__` in `osc/__init__.py`.
+- The version format is `MAJOR.MINOR.PATCH`.
+- Increase `PATCH` if you're making a patch release.
+- If any features are included, increase `MINOR` and reset `PATCH`.
 
 ## Update NEWS
 Generate a list of changes from the previous release:
