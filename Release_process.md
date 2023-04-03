@@ -7,7 +7,9 @@ cd osc
 ```
 
 ## Increase version
-- Increase `__version__` in `osc/__init__.py`.
+- Increase version in the following places:
+  - `__version__` in `osc/__init__.py`
+  - `Version:` in `contrib/osc.spec`
 - The version format is `MAJOR.MINOR.PATCH`.
 - Increase `PATCH` if you're making a patch release.
 - If any features are included, increase `MINOR` and reset `PATCH`.
@@ -39,8 +41,9 @@ cd $_
 ```
 
 ## Update sources
-* Remove the current tarball: `osc rm *.tar.gz && rm *.tar.gz`
-* Change `Version` in `osc.spec`
+* Remove the current tarball: `osc rm *.tar.gz`
+* Sync spec with the spec from upstream git
+* Change `Version` in `osc.spec` (if needed)
 * Generate a new tarball and apply the version change to other files: `osc service manualrun`
 * Add the new tarball: `osc add *.tar.gz`
 * Update the changelog by running `osc vc` and use the relevant part of the NEWS file from git
