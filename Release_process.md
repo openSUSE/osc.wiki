@@ -25,6 +25,10 @@ Update `NEWS` file accordingly. Include only changes relevant to the users. For 
 ```
 git commit -m "release MAJOR.MINOR.PATCH" -a
 git tag MAJOR.MINOR.PATCH
+
+# review the commit
+git show
+
 git push
 git push --tags
 ```
