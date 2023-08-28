@@ -52,6 +52,7 @@ cd $_
 * Add the new tarball: `osc add *.tar.gz`
 * Update the changelog by running `osc vc` and use the relevant part of the NEWS file from git
 * Review output of `osc status` and `osc diff` commands
+* Try a local build: `osc build`
 * Push changes: `osc commit`
 
 ## Submit a request to openSUSE:Tools
