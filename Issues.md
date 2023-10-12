@@ -26,6 +26,9 @@ These are known issue trackers related to osc.
   https://bugzilla.opensuse.org/buglist.cgi?resolution=---&f1=component&o1=notequals&v1=osc&f2=short_desc&o2=notregexp&v2=^[^a-z]*osc&short_desc=osc&short_desc_type=allwordssubstr
   * some of the listed bugs should be moved to `openSUSE Build Service / osc`
 
+* All bugs marked with `not:osc` in the whiteboard indicating that they don't belong to osc
+  https://bugzilla.opensuse.org/buglist.cgi?resolution=---&status_whiteboard=not%3Aosc&status_whiteboard_type=allwordssubstr
+
 
 ## bugzilla.redhat.com
 * All open bugs assigned to 'osc' component:
