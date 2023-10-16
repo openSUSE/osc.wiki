@@ -64,11 +64,13 @@ the next two weeks, a maintenance update is created for all released openSUSE ve
 
 
 # Releasing to pypi
+If you don't have an API token for uploading osc to pypi created yet, visit https://pypi.org/manage/account/ and create one.
+
 ```
 zypper install git python3-twine
 git clone https://github.com/openSUSE/osc.git
 cd osc
 python3 setup.py sdist
-read -s -p "Enter your pypi password: " TWINE_PASSWORD
-twine upload --username=<USER> --password="$TWINE_PASSWORD" dist/osc-*.tar.gz
+read -s -p "Enter your token uploading osc to pypi: " TOKEN
+twine upload --username=__token__ --password="$TOKEN" dist/osc-*.tar.gz
 ```
