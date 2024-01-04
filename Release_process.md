@@ -74,3 +74,26 @@ python3 setup.py sdist
 read -s -p "Enter your token uploading osc to pypi: " TOKEN
 twine upload --username=__token__ --password="$TOKEN" dist/osc-*.tar.gz
 ```
+
+
+# Releasing a maintenance release to SLE
+
+* List all branches: `osc -A ibs maintained osc`
+* Check if there's a corresponding branch for a supported release: https://www.suse.com/lifecycle#suse-linux-enterprise-server-15
+
+    We're changing the oldest supported release and the package gets inherited to newer releases automatically.
+
+* If there's a corresponding branch already, we can branch it directly
+
+    Otherwise we need use the `--new-package` option to branch against the selected project
+
+* Branch the package:
+
+    ```
+    osc -A ibs branch [--new-package] SUSE:SLE-15-SP{NUM}:Update/osc
+    ```
+
+* Checkout the sources (The previous `osc branch` suggests the command we should use)
+* Modify the sources as needed (typically sync with openSUSE:Factory/osc or openSUSE:Tools/osc)
+* Commit: `osc ci`
+* Submit the maintenance release: `osc mr`
