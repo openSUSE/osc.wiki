@@ -1,0 +1,26 @@
+OSC Roadmap
+===========
+There is currently no timeline, this page only explains the overall direction of the project.
+
+Constraints
+-----------
+* Keep in mind that the minimal supported Python version is 3.6 (this may change in the future versions of osc)
+
+Library
+-------
+* Split `osc.core` into smaller modules.
+* Replace any code that uses `ElementTree` with an objects that manages the XML.
+
+Commands
+--------
+* Split `osc.commandline` to `osc.commands`, one module per command.
+* Generate shell completion with argcomplete
+
+
+Coding style, sanity
+--------------------
+* Follow PEP 8.
+* Use black for any new code - but only where it makes sense.
+* Use type hints in all function/method declarations.
+* Reduce as many mypy errors as possible.
+* Reduce as many pylint warnings as possible.
