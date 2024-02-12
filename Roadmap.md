@@ -18,6 +18,8 @@ Library
 * Replace any code that uses `ElementTree` with an objects that manages the XML.
 * Consider moving from custom `BaseModel` and `XmlModel` to pydantic v2 once (and if) possible.
 * Replace `osc.OscConfigParser` if there's a config parser preserving comments.
+* Consider merging `CredentialsManagerDescriptor` classes into their `CredentialsManager` counterparts.
+
 
 Commands
 --------
