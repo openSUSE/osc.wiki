@@ -10,6 +10,7 @@ Library
 -------
 * Split `osc.core` into smaller modules.
 
+  * `connection` for anything related to HTTP(S) and URLs
   * `obs_api` for anything that communicates with OBS API
   * `obs_scm` for anything that handles OBS SCM checkouts
   * `util` for anything generic
