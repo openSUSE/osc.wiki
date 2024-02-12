@@ -9,6 +9,11 @@ Constraints
 Library
 -------
 * Split `osc.core` into smaller modules.
+
+  * `obs_api` for anything that communicates with OBS API
+  * `obs_scm` for anything that handles OBS SCM checkouts
+  * `util` for anything generic
+
 * Replace any code that uses `ElementTree` with an objects that manages the XML.
 
 Commands
