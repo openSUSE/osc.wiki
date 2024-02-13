@@ -25,6 +25,8 @@ Commands
 --------
 * Split `osc.commandline` to `osc.commands`, one module per command.
 * Generate shell completion with argcomplete
+* Figure out how to deal with `project/package` vs `project package` arguments, make sure completion works for them.
+  Argparse processes all arguments at once, has no callback that would allow us to split args and inject them back to the yet unparsed args.
 
 
 Coding style, sanity
