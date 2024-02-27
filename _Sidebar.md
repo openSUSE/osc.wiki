@@ -4,7 +4,7 @@
 * [[Found an issue?|Issues]]
 * [[Release process|Release_process]]
 * [[Roadmap]]
-* [Writing your own osc plugin](https://en.opensuse.org/openSUSE:OSC_plugins)
+* [Writing your own osc plugin](https://en.opensuse.org/openSUSE:OSC_plugins) (References the openSUSE Wiki)
 
 # End user information
 
