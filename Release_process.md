@@ -62,6 +62,11 @@ If within the next few days no major bugs are reported, the openSUSE:Tools/osc
 package is submitted to openSUSE:Factory. Moreover, if no major bugs are reported in
 the next two weeks, a maintenance update is created for all released openSUSE versions.
 
+# Creating tarball from a local git repo
+* :exclamation: You normally don't need to follow this step, it is documented just in case someone needs to generate a tarball without pushing all changes to GitHub first.
+* Commit changes to git repo and tag the commit
+* Run: `export PREFIX="osc-$(git describe --tags --abbrev=0)"; git archive --format=tar.gz --prefix="$PREFIX/" --output="$PREFIX.tar.gz" HEAD`
+
 
 # Releasing to pypi
 If you don't have an API token for uploading osc to pypi created yet, visit https://pypi.org/manage/account/ and create one.
