@@ -23,6 +23,9 @@ Update `NEWS` file accordingly. Include only changes relevant to the users. For 
 
 ## Commit, tag, push
 ```
+# generate the git commit and git tag commands
+python3 -c "import osc; print(f'git commit -m \'release {osc.__version__}\' -a'); print(f'git tag {osc.__version__}')"
+
 git commit -m "release MAJOR.MINOR.PATCH" -a
 git tag MAJOR.MINOR.PATCH
 
