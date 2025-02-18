@@ -7,6 +7,10 @@
    * Run `sudo timedatectl set-timezone <your-timezone>` (e.g. Europe/Prague) if the time zone needs a fix
    * Run `sudo chronyc makestep` to sync time with the time servers
 
+2. Make sure the apiurl is correct.
+   * The apiurl should start with `api.`, for example `https://api.opensuse.org`
+   * `https://build.opensuse.org` is not an API, it's a web frontend.
+
 # Network
 
 ## HTTP Error 408: Request Timeout
