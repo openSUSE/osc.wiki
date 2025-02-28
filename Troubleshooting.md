@@ -1,5 +1,14 @@
 # Authentication
 
+## General troubleshooting tips
+
+1. Remove cookiejar with session cookies before any auth attempt:
+   * Run ` ~/.local/state/osc/cookiejar`
+
+2. Run osc in the debug mode
+   * Add the following options to `osc`: `--debug --http-full-debug`
+   * :exclamation: Do not share the output with anyone, it contains sensitive information such as passwords and session cookies!
+
 ## SSH
 
 1. Make sure the system time is accurate.
