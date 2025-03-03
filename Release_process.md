@@ -72,6 +72,9 @@ the next two weeks, a maintenance update is created for all released openSUSE ve
 
 
 # Releasing to pypi
+Pushing a `X.Y[.Z]` tag to `master` branch automatically triggers pypi publisher. 
+
+<!--
 If you don't have an API token for uploading osc to pypi created yet, visit https://pypi.org/manage/account/ and create one.
 
 ```
@@ -82,7 +85,7 @@ python3 setup.py sdist
 read -s -p "Enter your token uploading osc to pypi: " TOKEN
 twine upload --username=__token__ --password="$TOKEN" dist/osc-*.tar.gz
 ```
-
+-->
 
 # Releasing a maintenance release to SLE
 
