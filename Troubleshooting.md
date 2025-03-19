@@ -20,6 +20,9 @@
    * The apiurl should start with `api.`, for example `https://api.opensuse.org`
    * `https://build.opensuse.org` is not an API, it's a web frontend.
 
+# Git
+If `osc co` or `git-obs repo clone` fails to checkout a package that is managed in Git, check `~/.ssh/ssh_config` for possible misconfigurations.
+
 # Network
 
 ## HTTP Error 408: Request Timeout
