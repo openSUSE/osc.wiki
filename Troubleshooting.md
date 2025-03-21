@@ -20,6 +20,10 @@
    * The apiurl should start with `api.`, for example `https://api.opensuse.org`
    * `https://build.opensuse.org` is not an API, it's a web frontend.
 
+3. If using `git-obs`, make sure the ssh key is available to ssh (ssh doesn't automatically use all keys found in `~/.ssh`, see `man ssh` for the default list of tried identity files):
+   * Either add the private key to ssh-agent: `ssh-add <private-key-path>`
+   * Or configure path to the private key: `git-obs login update <login> --new-ssh-key <private-key-path>`
+
 # Git
 If `osc co` or `git-obs repo clone` fails to checkout a package that is managed in Git, check `~/.ssh/ssh_config` for possible misconfigurations.
 
