@@ -42,3 +42,8 @@ We should notify them before making major changes.
 * Clone URL: https://github.com/openSUSE/autoupdate-perl.git
 * Status: active
 * Note: accessing `.osc`
+
+## oscfs
+* URL: https://github.com/mgerstner/oscfs
+* Clone URL: https://github.com/mgerstner/oscfs.git
+* Status: active
