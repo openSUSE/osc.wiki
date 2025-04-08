@@ -107,4 +107,5 @@ twine upload --username=__token__ --password="$TOKEN" dist/osc-*.tar.gz
 * Checkout the sources (The previous `osc branch` suggests the command we should use)
 * Modify the sources as needed (typically sync with openSUSE:Factory/osc or openSUSE:Tools/osc)
 * Commit: `osc ci`
-* Submit the maintenance release: `osc mr`
+* Submit the maintenance request: `osc mr`
+  * If targeting a release that is newer than the branch, append  `--release-project=SUSE:SLE-15-SP{NUM}:Update`
