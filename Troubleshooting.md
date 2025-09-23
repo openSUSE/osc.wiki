@@ -36,4 +36,10 @@ If `osc co` or `git-obs repo clone` fails to checkout a package that is managed 
    * Start with setting MTU to 1360. If it doesn't help, try a slightly lower value:
      * OpenVPN: `tun-mtu 1360`
      * NetworkManager: `tunnel-mtu=1360`
-  
+
+
+# Performance
+
+1. Overall slowness might be caused by a full file system.
+   * Free up some disk space, ideally to 90%+ free.
+   * The slow down is also amplified when running in a container that uses overlayfs.
