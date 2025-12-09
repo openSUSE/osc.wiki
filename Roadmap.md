@@ -36,3 +36,14 @@ Coding style, sanity
 * Use type hints in all function/method declarations.
 * Reduce as many mypy errors as possible.
 * Reduce as many pylint warnings as possible.
+
+
+The next major release (brainstorming, no exact plans yet)
+----------------------------------------------------------
+* python 3.13+
+* get rid of `decode_it()` and anything related to migration from python2
+* split commandline.py to individual commands
+  * unified arguments (e.g. prj/pac - remove the current ambiguity)
+  * argcomplete
+  * consider an alternative argument parser - argparse is slow when loading 100+ commands (includes subcommands)
+* probably wait until git-obs (and git workflow) are stabilized so we don't maintain it in 2 code bases
