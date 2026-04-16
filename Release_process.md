@@ -110,3 +110,7 @@ twine upload --username=__token__ --password="$TOKEN" dist/osc-*.tar.gz
 * Submit the maintenance request: `osc mr`
   * If targeting a release that is newer than the branch, append  `--release-project=SUSE:SLE-15-SP{NUM}:Update` or `
 --release-project=SUSE:SLE-15:Update`
+
+# Releasing to Leap 16:
+* wait until the package is in Factory
+* `git-obs -G obs pr forward --mode=sync pool/osc factory leap-16.0`
